@@ -46,6 +46,7 @@ Click a name to try it in your browser. The source code for these is private; my
 |---|---|
 | [**pico2w-webserver**](https://github.com/tradercentric/pico2w-webserver) | HTTPS web server for the Raspberry Pi Pico 2 W, built on FreeRTOS, lwIP and Mbed TLS |
 | [**esp32-ttgo-stock-ticker**](https://github.com/tradercentric/esp32-ttgo-stock-ticker) | Landscape stock ticker for the LilyGO TTGO T-Display, with Yahoo Finance quotes, a five-minute intraday price chart, and FreeRTOS |
+| [**esp32-voice-recorder**](https://github.com/tradercentric/esp32-voice-recorder) | Touchscreen voice recorder for a 2.8-inch ESP32-S3 display board, with WAV recording to microSD, playback, and an LVGL interface |
 | [**GY39-Micropython-ESP32**](https://github.com/tradercentric/GY39-Micropython-ESP32) | MicroPython on the ESP32 for the GY-39 light, temperature, humidity and pressure sensor |
 
 ## Messaging and data
