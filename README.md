@@ -45,6 +45,7 @@ Click a name to try it in your browser. The source code for these is private; my
 | Repository | What it is |
 |---|---|
 | [**wind-tunnel**](https://github.com/tradercentric/wind-tunnel) | Windows desktop wind tunnel that shows air flowing round a SolidCraft wing and estimates its lift, with a ready-to-run download |
+| [**flapless-aircraft**](https://github.com/tradercentric/flapless-aircraft) | SolidCraft concept model of a flapless aircraft with fluidic flight control, steered by air jets instead of hinged flaps |
 
 ## Microcontrollers and sensors
 
