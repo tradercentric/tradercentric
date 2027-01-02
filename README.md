@@ -40,6 +40,12 @@ Click a name to try it in your browser. The source code for these is private; my
 | [**sv535-eaf-mount**](https://github.com/tradercentric/sv535-eaf-mount) | 3D-printable EAF mount for the SVBONY SV535 |
 | [**scad2solidcraft**](https://github.com/tradercentric/scad2solidcraft) | Convert OpenSCAD designs to SolidCraft designs with editable features |
 
+## Simulation
+
+| Repository | What it is |
+|---|---|
+| [**wind-tunnel**](https://github.com/tradercentric/wind-tunnel) | Windows desktop wind tunnel that shows air flowing round a SolidCraft wing and estimates its lift, with a ready-to-run download |
+
 ## Microcontrollers and sensors
 
 | Repository | What it is |
